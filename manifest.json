@@ -1,7 +1,7 @@
 {
   "title": "Route Sweep",
-  "url": "https://REPLACE-WITH-YOUR-HOST/route-sweep/index.html",
-  "icon": "https://REPLACE-WITH-YOUR-HOST/route-sweep/icon.png",
+  "url": "https://github.com/ronaldvancoevorden-code/route-sweep/blob/main/index.html",
+  "icon": "https://github.com/ronaldvancoevorden-code/route-sweep/blob/main/icon.png",
   "description": "Swept path and clearance analysis for abnormal transport",
   "extensionType": [
     "project"
