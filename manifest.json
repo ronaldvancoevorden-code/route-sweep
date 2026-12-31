@@ -1,0 +1,10 @@
+{
+  "title": "Route Sweep",
+  "url": "https://REPLACE-WITH-YOUR-HOST/route-sweep/index.html",
+  "icon": "https://REPLACE-WITH-YOUR-HOST/route-sweep/icon.png",
+  "description": "Swept path and clearance analysis for abnormal transport",
+  "extensionType": [
+    "project"
+  ],
+  "enabled": true
+}
